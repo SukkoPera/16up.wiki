@@ -26,7 +26,7 @@ I can guess what you're thinking now: "I perfectly know every piece of software 
 As if this wasn't enough, note **the modification mentioned above wouldn't be of any help** with this issue.
 
 [[bazinga.png]]
-*See? This happens ~200 microseconds after power-on!*
+*See? This happens ~200 microseconds after power-on! BTW, it was only possible to take this picture \*after\* the mod detailed below was performed, so it also shows it works to prevent the problem!*
 
 ## But There's Hope
 So, ideally, we would need a fix that could first of all protect the CPU from these internal short-circuits on the address bus, while possibly allowing a card plugged in the Expansion connector to control (or safely override) U11.
