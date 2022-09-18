@@ -25,6 +25,9 @@ I can guess what you're thinking now: "I perfectly know every piece of software 
 
 As if this wasn't enough, note **the modification mentioned above wouldn't be of any help** with this issue.
 
+[[bazinga.png]]
+*See? This happens ~200 microseconds after power-on!*
+
 ## But There's Hope
 So, ideally, we would need a fix that could first of all protect the CPU from these internal short-circuits on the address bus, while possibly allowing a card plugged in the Expansion connector to control (or safely override) U11.
 
@@ -37,6 +40,11 @@ It turns out that such a fix can be carried out much easier than expected:
    - Via a few millimeters straight above the pad
    - Rightmost two pads of the D2 solder jumper between U11 and U7
 
+[[d2.png]]
+
 This is the recommended way to perform the mod, which is **fully reversible** (no cut tracks, just remove the resistor and plug the pin back into the socket to undo), but you can perform it even without removing the mainboard from the case, by just cutting pin 8 flush to the mainboard and soldering the other leg of the resistor to the D2 pads.
 
 While this mod might not look as clean as the one mentioned above, it will effectively let U11 drive D2 only when there is nothing else doing so. This will prevent the short circuit at power-on and will allow expansion cards to take full control of the data bus, D2 included, without any danger, while allowing **normal operation of the Datassette** . As it is very **easy**, introduces **no limitations** and **fixes an inherent issue of the design**, **I recommend every C16 owner to perform it**.
+
+[[mod.jpg]]
+*Please ignore the red wire, it's for the 64k RAM mod*
