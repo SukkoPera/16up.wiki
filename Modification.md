@@ -1,5 +1,5 @@
 ## TL;DR
-If you want to equip your C16 with an external User Port that is compatible with that of the Plus/4 you will need to perform a small modification inside your C16. But even if you couldn't care less about having a User Port, you should do the mod anyway as it fixes an inherent design flaw of the machine that slowly kills your precious CPU.
+If you want to equip your C16 with an external User Port that is compatible with that of the Plus/4 you will need to perform a small modification inside your computer. But even if you couldn't care less about having a User Port, you should do the mod anyway as it fixes an inherent design flaw of the machine that slowly kills your precious CPU.
 
 ## The problem
 When C= engineers were designing the Plus/4, they needed a way to read the *Cassette Sense* signal coming from the Datassette, in order to know when a key was pressed on it (this is what allows the KERNAL to clear the screen and start the Datassette motor when you actually press Play upon the *Press Play on Tape* message).
@@ -38,10 +38,10 @@ It turns out that such a fix can be carried out much easier than expected:
 4. Solder a 2.2k resistor between the lifted pin and the D2 line, which you can find at any of the following spots (see picture):
    - Pad where the pin was originally soldered
    - Via a few millimeters straight above the pad
-   - Rightmost two pads of the D2 solder jumper between U11 and U7
+   - Top right pad of the D2 solder jumper between U11 and U7
 
 [[d2.png]]
-*Image taken through the [LittleSixteen Project](https://github.com/SukkoPera/LittleSixteen), but it'll match a stock C16 pretty closely. Note that the not-highlighted bottom pada of the D2 solder jumper are also good, as they are shorted with the top right one on a stock machine.*
+*Image taken through the [LittleSixteen Project](https://github.com/SukkoPera/LittleSixteen), but it'll match a stock C16 pretty closely. Note that the not-highlighted bottom pads of the D2 solder jumper are also good, as they are shorted with the top right one on a stock machine.*
 
 This is the recommended way to perform the mod, which is **fully reversible** (no cut tracks, just remove the resistor and plug the pin back into the socket to undo), but you can perform it even without removing the mainboard from the case, by just cutting pin 8 flush to the mainboard and soldering the other leg of the resistor to the D2 pads.
 
