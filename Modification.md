@@ -41,6 +41,7 @@ It turns out that such a fix can be carried out much easier than expected:
    - Rightmost two pads of the D2 solder jumper between U11 and U7
 
 [[d2.png]]
+*Image taken through the [LittleSixteen Project](https://github.com/SukkoPera/LittleSixteen), but it'll match a stock C16 1:1.*
 
 This is the recommended way to perform the mod, which is **fully reversible** (no cut tracks, just remove the resistor and plug the pin back into the socket to undo), but you can perform it even without removing the mainboard from the case, by just cutting pin 8 flush to the mainboard and soldering the other leg of the resistor to the D2 pads.
 
