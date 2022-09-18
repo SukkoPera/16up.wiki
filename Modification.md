@@ -1,5 +1,5 @@
 ## TL;DR
-If you want to equip your C16 with an external User Port that is compatible with that of the Plus/4 you will need to perform a small modification inside your C16. But even if you are not interested in having a User Port, you should do the mod anyway, as it fixes an inherent design flaw of the machine that slowly kills your CPU.
+If you want to equip your C16 with an external User Port that is compatible with that of the Plus/4 you will need to perform a small modification inside your C16. But even if you couldn't care less about having a User Port, you should do the mod anyway as it fixes an inherent design flaw of the machine that slowly kills your precious CPU.
 
 ## The problem
 When C= engineers were designing the Plus/4, they needed a way to read the *Cassette Sense* signal coming from the Datassette, in order to know when a key was pressed on it (this is what allows the KERNAL to clear the screen and start the Datassette motor when you actually press Play upon the *Press Play on Tape* message).
