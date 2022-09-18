@@ -45,7 +45,7 @@ It turns out that such a fix can be carried out much easier than expected:
 
 This is the recommended way to perform the mod, which is **fully reversible** (no cut tracks, just remove the resistor and plug the pin back into the socket to undo), but you can perform it even without removing the mainboard from the case, by just cutting pin 8 flush to the mainboard and soldering the other leg of the resistor to the D2 pads.
 
-While this mod might not look as clean as the one mentioned above, it will effectively let U11 drive D2 only when there is nothing else doing so. This will prevent the short circuit at power-on and will allow expansion cards to take full control of the data bus, D2 included, without any danger, while allowing **normal operation of the Datassette** . As it is very **easy**, introduces **no limitations** and **fixes an inherent issue of the design**, **I recommend every C16 owner to perform it**.
+While this mod might not look as clean as the one mentioned above, it will effectively let U11 drive D2 only when there is nothing else doing so. This will prevent the short circuit at power-on and will allow expansion cards to take full control of the data bus, D2 included, without any danger, while allowing **normal operation of the Datassette**. As it is very **easy**, introduces **no limitations** and **fixes an inherent issue of the design**, **I recommend every C16 owner to perform it**.
 
 [[mod.jpg]]
 *Please ignore the red wire, it's for the 64k RAM mod.*
