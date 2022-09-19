@@ -28,7 +28,7 @@ As if this wasn't enough, note **the modification mentioned above wouldn't be of
 [[bazinga.png]]
 *See? This happens ~200 microseconds after power-on! BTW, it was only possible to take this picture \*after\* the mod detailed below was performed, so it also shows it works to prevent the problem! It also shows how bad signal integrity is, on the C16, but let's pretend we don't see that...*
 
-## But There's Hope
+## A New Hope
 So, ideally, we would need a fix that could first of all protect the CPU from these internal short-circuits on the address bus, while possibly allowing a card plugged in the Expansion connector to control (or safely override) U11.
 
 It turns out that such a fix can be carried out much easier than expected:
