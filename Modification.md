@@ -35,13 +35,13 @@ It turns out that such a fix can be carried out much easier than expected:
 1. Unsolder U11 (and don't throw the chip away)
 2. Solder a 14-pin socket in its place
 3. Lift pin 8 of the chip (Rightmost pin of the top row) and plug it back into the socket making sure pin 8 does NOT make contact
-4. Solder a 2.2k resistor between the lifted pin and the D2 line, which you can find at any of the following spots (see picture):
+4. Solder a 1k resistor (Do NOT use other values!) between the lifted pin and the D2 line, which you can find at any of the following spots (see picture):
    - Pad where the pin was originally soldered
    - Via a few millimeters straight above the pad
    - Top right pad of the D2 solder jumper between U11 and U7
 
 [[d2.png]]
-*Image taken through the [LittleSixteen Project](https://github.com/SukkoPera/LittleSixteen), but it'll match a stock C16 pretty closely. Note that the not-highlighted bottom pads of the D2 solder jumper are also good, as they are shorted with the top right one on a stock machine.*
+*Image taken through the [LittleSixteen Project](https://github.com/SukkoPera/LittleSixteen), but it'll match a stock C16 pretty closely. Note that the not-highlighted bottom pads of the D2 solder jumper (labeled *JP2* here) are also good, as they are shorted with the top right one on a stock machine.*
 
 This is the recommended way to perform the mod, which is **fully reversible** (no cut tracks, just remove the resistor and plug the pin back into the socket to undo), but you can perform it even without removing the mainboard from the case, by just cutting pin 8 flush to the mainboard and soldering the other leg of the resistor to the D2 pads.
 
