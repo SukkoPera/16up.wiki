@@ -32,7 +32,7 @@ As if this wasn't enough, note **the modification mentioned above wouldn't be of
 So, ideally, we would need a fix that could first of all protect the CPU from these internal short-circuits on the address bus, while possibly allowing a card plugged in the Expansion connector to control (or safely override) U11.
 
 It turns out that such a fix can be carried out much easier than expected:
-1. Unsolder U11 (and don't throw the chip away)
+1. Desolder U11 (and don't throw the chip away)
 2. Solder a 14-pin socket in its place
 3. Lift pin 8 of the chip (Rightmost pin of the top row) and plug it back into the socket making sure pin 8 does NOT make contact
 4. Solder a 1k resistor (Do NOT use other values!) between the lifted pin and the D2 line, which you can find at any of the following spots (see picture):
@@ -49,3 +49,16 @@ While this mod might not look as clean as the one mentioned above, it will effec
 
 [[mod.jpg]]
 *Please ignore the red wire, it's for the 64k RAM mod.*
+
+## Do It With Style
+If you can solder SMD stuff, there is a more elegant way of performing the mod:
+1. Desolder U11
+2. Take a 14-pin socket and a 0805 1k resistor
+3. Solder the latter so that one end gets on the via right above U11 pin 8 (which is still D2) while the other end goes to leg 8 of the socket, which must be bent and cut so that it no longer connects to its designed hole
+4. Solder the rest of the socket legs normally
+5. Put the chip back into the socket
+
+This makes the whole thing really solid and pretty invisible.
+
+[[mod_smd.jpg]]
+*Ignore the clip, it's for yet another RAM expansion.*
